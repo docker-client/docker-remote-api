@@ -189,6 +189,7 @@ components:
           type: "array"
           items:
             type: "string"
+          x-nullable: true
         Size:
           type: "integer"
           format: "int64"
@@ -909,7 +910,7 @@ components:
       description: |
         Health stores information about the container's healthcheck results.
       type: "object"
-      x-nullable: true
+#    x-nullable: true
       properties:
         Status:
           description: |
@@ -935,13 +936,14 @@ components:
           description: |
             Log contains the last few results (oldest first)
           items:
+            x-nullable: true
             $ref: "#/components/schemas/HealthcheckResult"
 
     HealthcheckResult:
       description: |
         HealthcheckResult stores information about a single run of a healthcheck probe
       type: "object"
-      x-nullable: true
+#    x-nullable: true
       properties:
         Start:
           description: |
@@ -1372,11 +1374,11 @@ components:
 
             `{"<port>/<tcp|udp|sctp>": {}}`
           type: "object"
-          x-nullable: true
+#        x-nullable: true
           additionalProperties:
             type: "object"
-            enum:
-              - {}
+#            enum:
+#              - {}
             default: {}
           example:
             "80/tcp": {}
@@ -1416,9 +1418,9 @@ components:
         ArgsEscaped:
           description: "Command is already escaped (Windows only)"
           type: "boolean"
-          default: false
+#        default: false
           example: false
-          x-nullable: true
+#        x-nullable: true
         Image:
           description: |
             The name (or reference) of the image to use when creating the container,
@@ -1432,8 +1434,8 @@ components:
           type: "object"
           additionalProperties:
             type: "object"
-            enum:
-              - {}
+#            enum:
+#              - {}
             default: {}
         WorkingDir:
           description: "The working directory for commands to run in."
@@ -1453,12 +1455,12 @@ components:
         NetworkDisabled:
           description: "Disable networking for the container."
           type: "boolean"
-          x-nullable: true
+#        x-nullable: true
         OnBuild:
           description: |
             `ONBUILD` metadata that were defined in the image's `Dockerfile`.
           type: "array"
-          x-nullable: true
+#        x-nullable: true
           items:
             type: "string"
           example: []
@@ -1475,7 +1477,8 @@ components:
             Signal to stop a container as a string or unsigned integer.
           type: "string"
           example: "SIGTERM"
-          x-nullable: true
+          default: "SIGTERM"
+#          x-nullable: true
         StopTimeout:
           description: |
             Timeout to stop a container in seconds. If omitted, the daemon-wide
@@ -1486,7 +1489,7 @@ components:
           description: |
             Shell for when `RUN`, `CMD`, and `ENTRYPOINT` uses a shell.
           type: "array"
-          x-nullable: true
+#          x-nullable: true
           items:
             type: "string"
           example: ["/bin/sh", "-c"]
@@ -1510,8 +1513,8 @@ components:
           x-nullable: true
           additionalProperties:
             type: "object"
-            enum:
-              - {}
+#            enum:
+#              - {}
             default: {}
           example:
             "80/tcp": {}
@@ -1548,8 +1551,8 @@ components:
           type: "object"
           additionalProperties:
             type: "object"
-            enum:
-              - {}
+#            enum:
+#              - {}
             default: {}
           example:
             "/app/data": {}
@@ -1725,7 +1728,8 @@ components:
         Information about the storage driver used to store the container's and
         image's filesystem.
       type: "object"
-      required: [Name, Data]
+      required: [Name]
+#    required: [Name, Data]
       properties:
         Name:
           description: "Name of the storage driver."
@@ -1739,7 +1743,7 @@ components:
             This information is driver-specific, and depends on the storage-driver
             in use, and should be used for informational purposes only.
           type: "object"
-          x-nullable: false
+#        x-nullable: false
           additionalProperties:
             type: "string"
           example:
@@ -1809,6 +1813,7 @@ components:
       type: "integer"
       format: "uint8"
       enum: [0, 1, 2]
+      x-enum-varnames: ["T0", "T1", "T2"]
       x-nullable: false
 
     ImageInspect:
@@ -1898,7 +1903,7 @@ components:
           description: |
             Optional message that was set when committing or importing the image.
           type: "string"
-          x-nullable: true
+          x-nullable: false
           example: ""
         Created:
           description: |
@@ -1909,14 +1914,14 @@ components:
             and omitted otherwise.
           type: "string"
           format: "dateTime"
-          x-nullable: true
+          x-nullable: false
           example: "2022-02-04T21:20:12.497794809Z"
         Author:
           description: |
             Name of the author that was specified when committing the image, or as
             specified through MAINTAINER (deprecated) in the Dockerfile.
           type: "string"
-          x-nullable: true
+          x-nullable: false
           example: ""
         Config:
           $ref: "#/components/schemas/ImageConfig"
@@ -1944,7 +1949,7 @@ components:
             for Windows).
           type: "string"
           example: ""
-          x-nullable: true
+#        x-nullable: true
         Size:
           description: |
             Total size of the image variant, including all layers it is composed of.
@@ -1999,7 +2004,7 @@ components:
               type: "string"
               format: "dateTime"
               example: "2022-02-28T14:40:02.623929178Z"
-              x-nullable: true
+#            x-nullable: true
 
     Identity:
       description: |-
@@ -2221,12 +2226,12 @@ components:
       required:
         - Id
         - ParentId
-        - RepoTags
-        - RepoDigests
+#      - RepoTags
+#      - RepoDigests
         - Created
         - Size
         - SharedSize
-        - Labels
+#      - Labels
         - Containers
       properties:
         Id:
@@ -2261,7 +2266,7 @@ components:
             empty if no tags reference the image, in which case the image is
             "untagged", in which case it can still be referenced by its ID.
           type: "array"
-          x-nullable: false
+#        x-nullable: false
           items:
             type: "string"
           example:
@@ -2279,7 +2284,7 @@ components:
             from a registry, or if the image was pushed to a registry, which is when
             the manifest is generated and its digest calculated.
           type: "array"
-          x-nullable: false
+#        x-nullable: false
           items:
             type: "string"
           example:
@@ -2313,7 +2318,7 @@ components:
         Labels:
           description: "User-defined key/value metadata."
           type: "object"
-          x-nullable: false
+#        x-nullable: false
           additionalProperties:
             type: "string"
           example:
@@ -2443,7 +2448,8 @@ components:
 
     Volume:
       type: "object"
-      required: [Name, Driver, Mountpoint, Labels, Scope, Options]
+      required: [Name, Driver, Mountpoint, Options]
+#    required: [Name, Driver, Mountpoint, Labels, Scope, Options]
       x-nullable: false
       properties:
         Name:
@@ -2482,7 +2488,7 @@ components:
         Labels:
           type: "object"
           description: "User-defined key/value metadata."
-          x-nullable: false
+#        x-nullable: false
           additionalProperties:
             type: "string"
           example:
@@ -2494,13 +2500,14 @@ components:
             The level at which the volume exists. Either `global` for cluster-wide,
             or `local` for machine level.
           default: "local"
-          x-nullable: false
+#        x-nullable: false
           enum: ["local", "global"]
           example: "local"
         ClusterVolume:
           $ref: "#/components/schemas/ClusterVolume"
         Options:
           type: "object"
+          x-nullable: true
           description: |
             The driver specific options used when creating the volume.
           additionalProperties:
@@ -4557,7 +4564,7 @@ components:
                 [hosts(5)](http://man7.org/linux/man-pages/man5/hosts.5.html)
                 man page:
 
-                    IP_address canonical_hostname [aliases...]
+                    IP_address canonical_hostname [aliases]
               items:
                 type: "string"
             DNSConfig:
@@ -6082,7 +6089,7 @@ components:
         ContainerState stores container's running state. It's part of ContainerJSONBase
         and will be returned by the "inspect" command.
       type: "object"
-      x-nullable: true
+#    x-nullable: true
       properties:
         Status:
           description: |
@@ -6141,6 +6148,7 @@ components:
           type: "string"
           example: "2020-01-06T09:07:59.461876391Z"
         Health:
+          x-nullable: true
           $ref: "#/components/schemas/Health"
 
     ContainerCreateResponse:
@@ -6148,7 +6156,8 @@ components:
       type: "object"
       title: "ContainerCreateResponse"
       x-go-name: "CreateResponse"
-      required: [Id, Warnings]
+      required: [Id]
+#    required: [Id, Warnings]
       properties:
         Id:
           description: "The ID of the created container"
@@ -6793,6 +6802,7 @@ components:
       x-go-name: "WaitResponse"
       title: "ContainerWaitResponse"
       required: [StatusCode]
+#    required: [StatusCode, Error]
       properties:
         StatusCode:
           description: "Exit code of the container"
@@ -7070,6 +7080,7 @@ components:
             The version of the cgroup.
           type: "string"
           enum: ["1", "2"]
+          x-enum-varnames: ["V1", "V2"]
           default: "1"
           example: "1"
         NEventsListener:
