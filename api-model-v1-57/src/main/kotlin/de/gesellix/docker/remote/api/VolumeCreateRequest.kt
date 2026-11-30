@@ -43,7 +43,7 @@ data class VolumeCreateRequest(
     var name: kotlin.String? = null,
     // Name of the volume driver to use.
     @Json(name = "Driver")
-    var driver: kotlin.String? = "local",
+    var driver: kotlin.String? = null,
     // A mapping of driver options and values. These options are passed directly to the driver and are driver specific.
     @Json(name = "DriverOpts")
     var driverOpts: kotlin.collections.MutableMap<kotlin.String, kotlin.String>? = null,

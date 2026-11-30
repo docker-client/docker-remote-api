@@ -62,7 +62,7 @@ data class ImageConfig(
     var healthcheck: HealthConfig? = null,
     // Command is already escaped (Windows only)
     @Json(name = "ArgsEscaped")
-    var argsEscaped: kotlin.Boolean? = false,
+    var argsEscaped: kotlin.Boolean? = null,
     // An object mapping mount point paths inside the container to empty objects.
     @Json(name = "Volumes")
     var volumes: kotlin.collections.MutableMap<kotlin.String, kotlin.Any>? = null,

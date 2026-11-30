@@ -39,7 +39,7 @@ import de.gesellix.docker.remote.api.MountVolumeOptionsDriverConfig
 data class MountVolumeOptions(
     // Populate volume with data from the target.
     @Json(name = "NoCopy")
-    var noCopy: kotlin.Boolean? = false,
+    var noCopy: kotlin.Boolean? = null,
     // User-defined key/value metadata.
     @Json(name = "Labels")
     var labels: kotlin.collections.MutableMap<kotlin.String, kotlin.String>? = null,

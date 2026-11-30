@@ -65,7 +65,7 @@ data class Volume(
     var labels: kotlin.collections.MutableMap<kotlin.String, kotlin.String>? = null,
     // The level at which the volume exists. Either `global` for cluster-wide, or `local` for machine level.
     @Json(name = "Scope")
-    var scope: Volume.Scope? = Scope.Local,
+    var scope: Volume.Scope? = null,
     @Json(name = "ClusterVolume")
     var clusterVolume: ClusterVolume? = null,
     @Json(name = "UsageData")

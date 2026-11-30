@@ -36,7 +36,7 @@ import com.squareup.moshi.JsonClass
 data class SwarmSpecCAConfigExternalCAsInner(
     // Protocol for communication with the external CA (currently only `cfssl` is supported).
     @Json(name = "Protocol")
-    var protocol: SwarmSpecCAConfigExternalCAsInner.Protocol? = Protocol.Cfssl,
+    var protocol: SwarmSpecCAConfigExternalCAsInner.Protocol? = null,
     // URL where certificate signing requests should be sent.
     @Json(name = "URL")
     var URL: kotlin.String? = null,

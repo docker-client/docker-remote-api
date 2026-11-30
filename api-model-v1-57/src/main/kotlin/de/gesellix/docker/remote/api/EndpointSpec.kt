@@ -37,7 +37,7 @@ import de.gesellix.docker.remote.api.EndpointPortConfig
 data class EndpointSpec(
     // The mode of resolution to use for internal load balancing between tasks.
     @Json(name = "Mode")
-    var mode: EndpointSpec.Mode? = Mode.Vip,
+    var mode: EndpointSpec.Mode? = null,
     // List of exposed ports that this service is accessible on from the outside. Ports can only be provided if `vip` resolution mode is used.
     @Json(name = "Ports")
     var ports: kotlin.collections.MutableList<EndpointPortConfig>? = null,

@@ -65,13 +65,13 @@ data class Swarm(
     var rootRotationInProgress: kotlin.Boolean? = null,
     // DataPathPort specifies the data path port number for data traffic. Acceptable port range is 1024 to 49151. If no port is set or is set to 0, the default port (4789) is used.
     @Json(name = "DataPathPort")
-    var dataPathPort: kotlin.Int? = 4789,
+    var dataPathPort: kotlin.Int? = null,
     // Default Address Pool specifies default subnet pools for global scope networks.
     @Json(name = "DefaultAddrPool")
     var defaultAddrPool: kotlin.collections.MutableList<kotlin.String>? = null,
     // SubnetSize specifies the subnet size of the networks created from the default subnet pool.
     @Json(name = "SubnetSize")
-    var subnetSize: kotlin.Int? = 24,
+    var subnetSize: kotlin.Int? = null,
     @Json(name = "JoinTokens")
     var joinTokens: JoinTokens? = null,
 )

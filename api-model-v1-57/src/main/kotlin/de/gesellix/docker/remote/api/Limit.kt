@@ -41,5 +41,5 @@ data class Limit(
     var memoryBytes: kotlin.Long? = null,
     // Limits the maximum number of PIDs in the container. Set `0` for unlimited.
     @Json(name = "Pids")
-    var pids: kotlin.Long? = 0L,
+    var pids: kotlin.Long? = null,
 )

@@ -37,7 +37,7 @@ import de.gesellix.docker.remote.api.Reachability
 @JsonClass(generateAdapter = true)
 data class ManagerStatus(
     @Json(name = "Leader")
-    var leader: kotlin.Boolean? = false,
+    var leader: kotlin.Boolean? = null,
     @Json(name = "Reachability")
     var reachability: Reachability? = null,
     // The IP address and port at which the manager is reachable.

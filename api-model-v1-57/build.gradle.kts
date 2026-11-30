@@ -35,6 +35,7 @@ openApiGenerate {
     inputSpec.set(file("./docker-engine-api-v$remoteApiVersion.yaml").absolutePath)
     configFile.set(file("./openapi-generator-config.yaml").absolutePath)
     outputDir.set(file(".").absolutePath)
+    templateDir.set(file("./templates").absolutePath)
 }
 val openApiGenerateCleanupBuildScript by tasks.register("openApiGenerateCleanupBuildScript") {
     group = "openapi tools"

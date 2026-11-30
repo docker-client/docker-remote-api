@@ -67,7 +67,7 @@ data class ExecConfig(
     var cmd: kotlin.collections.MutableList<kotlin.String>? = null,
     // Runs the exec process with extended privileges.
     @Json(name = "Privileged")
-    var privileged: kotlin.Boolean? = false,
+    var privileged: kotlin.Boolean? = null,
     // The user, and optionally, group to run the exec process inside the container. Format is one of: `user`, `user:group`, `uid`, or `uid:gid`.
     @Json(name = "User")
     var user: kotlin.String? = null,
