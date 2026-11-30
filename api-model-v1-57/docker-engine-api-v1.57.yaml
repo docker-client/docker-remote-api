@@ -9,7 +9,9 @@
 # - There is no maximum line length, for ease of editing and pretty diffs.
 # - operationIds are in the format "NounVerb", with a singular noun.
 
-openapi: "3.2.0"
+# openapi-generator (7.28.0) does not recognize 3.2.0 yet; the spec uses no 3.2-only features.
+# openapi: "3.2.0"
+openapi: "3.1.0"
 jsonSchemaDialect: "https://spec.openapis.org/oas/3.1/dialect/base"
 servers:
   - url: "/v1.57"
