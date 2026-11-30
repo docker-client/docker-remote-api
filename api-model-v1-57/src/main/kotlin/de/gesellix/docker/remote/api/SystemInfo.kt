@@ -176,10 +176,10 @@ data class SystemInfo(
     var loggingDriver: kotlin.String? = null,
     // The driver to use for managing cgroups.
     @Json(name = "CgroupDriver")
-    var cgroupDriver: SystemInfo.CgroupDriver? = CgroupDriver.Cgroupfs,
+    var cgroupDriver: SystemInfo.CgroupDriver? = null,
     // The version of the cgroup.
     @Json(name = "CgroupVersion")
-    var cgroupVersion: SystemInfo.CgroupVersion? = CgroupVersion.V1,
+    var cgroupVersion: SystemInfo.CgroupVersion? = null,
     // Number of event listeners subscribed.
     @Json(name = "NEventsListener")
     var neventsListener: kotlin.Int? = null,
@@ -206,7 +206,7 @@ data class SystemInfo(
     var memTotal: kotlin.Long? = null,
     // Address / URL of the index server that is used for image search, and as a default for user authentication for Docker Hub and Docker Cloud.
     @Json(name = "IndexServerAddress")
-    var indexServerAddress: kotlin.String? = "https://index.docker.io/v1/",
+    var indexServerAddress: kotlin.String? = null,
     @Json(name = "RegistryConfig")
     var registryConfig: RegistryServiceConfig? = null,
     // User-defined resources can be either Integer resources (e.g, `SSD=3`) or String resources (e.g, `GPU=UUID1`).
@@ -238,15 +238,15 @@ data class SystemInfo(
     var runtimes: kotlin.collections.MutableMap<kotlin.String, Runtime>? = null,
     // Name of the default OCI runtime that is used when starting containers.  The default can be overridden per-container at create time.
     @Json(name = "DefaultRuntime")
-    var defaultRuntime: kotlin.String? = "runc",
+    var defaultRuntime: kotlin.String? = null,
     @Json(name = "Swarm")
     var swarm: SwarmInfo? = null,
     // Indicates if live restore is enabled.  If enabled, containers are kept running when the daemon is shutdown or upon daemon start if running containers are detected.
     @Json(name = "LiveRestoreEnabled")
-    var liveRestoreEnabled: kotlin.Boolean? = false,
+    var liveRestoreEnabled: kotlin.Boolean? = null,
     // Represents the isolation technology to use as a default for containers. The supported values are platform-specific.  If no isolation value is specified on daemon start, on Windows client, the default is `hyperv`, and on Windows server, the default is `process`.  This option is currently not used on other platforms.
     @Json(name = "Isolation")
-    var isolation: SystemInfo.Isolation? = Isolation.Default,
+    var isolation: SystemInfo.Isolation? = null,
     // Name and, optional, path of the `docker-init` binary.  If the path is omitted, the daemon searches the host's `$PATH` for the binary and uses the first result.
     @Json(name = "InitBinary")
     var initBinary: kotlin.String? = null,

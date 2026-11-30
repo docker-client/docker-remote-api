@@ -39,5 +39,5 @@ data class NetworkDisconnectRequest(
     var container: kotlin.String,
     // Force the container to disconnect from the network.
     @Json(name = "Force")
-    var force: kotlin.Boolean? = false,
+    var force: kotlin.Boolean? = null,
 )

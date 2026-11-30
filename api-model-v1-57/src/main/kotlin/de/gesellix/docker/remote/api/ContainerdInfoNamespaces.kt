@@ -36,8 +36,8 @@ import com.squareup.moshi.JsonClass
 data class ContainerdInfoNamespaces(
     // The default containerd namespace used for containers managed by the daemon.  The default namespace for containers is \"moby\", but will be suffixed with the `<uid>.<gid>` of the remapped `root` if user-namespaces are enabled and the containerd image-store is used.
     @Json(name = "Containers")
-    var containers: kotlin.String? = "moby",
+    var containers: kotlin.String? = null,
     // The default containerd namespace used for plugins managed by the daemon.  The default namespace for plugins is \"plugins.moby\", but will be suffixed with the `<uid>.<gid>` of the remapped `root` if user-namespaces are enabled and the containerd image-store is used.
     @Json(name = "Plugins")
-    var plugins: kotlin.String? = "plugins.moby",
+    var plugins: kotlin.String? = null,
 )

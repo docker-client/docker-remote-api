@@ -36,7 +36,7 @@ import de.gesellix.docker.remote.api.IPAMConfig
 data class IPAM(
     // Name of the IPAM driver to use.
     @Json(name = "Driver")
-    var driver: kotlin.String? = "default",
+    var driver: kotlin.String? = null,
     // List of IPAM configuration options, specified as a map:  ``` {\"Subnet\": <CIDR>, \"IPRange\": <CIDR>, \"Gateway\": <IP address>, \"AuxAddress\": <device_name:IP address>} ```
     @Json(name = "Config")
     var config: kotlin.collections.MutableList<IPAMConfig>? = null,

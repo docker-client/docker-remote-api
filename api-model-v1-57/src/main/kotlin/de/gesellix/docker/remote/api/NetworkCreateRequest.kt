@@ -50,7 +50,7 @@ data class NetworkCreateRequest(
     var name: kotlin.String,
     // Name of the network driver plugin to use.
     @Json(name = "Driver")
-    var driver: kotlin.String? = "bridge",
+    var driver: kotlin.String? = null,
     // The level at which the network exists (e.g. `swarm` for cluster-wide or `local` for machine level).
     @Json(name = "Scope")
     var scope: kotlin.String? = null,
@@ -65,7 +65,7 @@ data class NetworkCreateRequest(
     var ingress: kotlin.Boolean? = null,
     // Creates a config-only network. Config-only networks are placeholder networks for network configurations to be used by other networks. Config-only networks cannot be used directly to run containers or services.
     @Json(name = "ConfigOnly")
-    var configOnly: kotlin.Boolean? = false,
+    var configOnly: kotlin.Boolean? = null,
     // Specifies the source which will provide the configuration for this network. The specified network must be an existing config-only network; see ConfigOnly.
     @Json(name = "ConfigFrom")
     var configFrom: ConfigReference? = null,

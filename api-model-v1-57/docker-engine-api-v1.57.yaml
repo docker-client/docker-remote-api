@@ -1477,7 +1477,6 @@ components:
             Signal to stop a container as a string or unsigned integer.
           type: "string"
           example: "SIGTERM"
-          default: "SIGTERM"
 #          x-nullable: true
         StopTimeout:
           description: |

@@ -70,25 +70,25 @@ data class ContainerCreateRequest(
     var user: kotlin.String? = null,
     // Whether to attach to `stdin`.
     @Json(name = "AttachStdin")
-    var attachStdin: kotlin.Boolean? = false,
+    var attachStdin: kotlin.Boolean? = null,
     // Whether to attach to `stdout`.
     @Json(name = "AttachStdout")
-    var attachStdout: kotlin.Boolean? = true,
+    var attachStdout: kotlin.Boolean? = null,
     // Whether to attach to `stderr`.
     @Json(name = "AttachStderr")
-    var attachStderr: kotlin.Boolean? = true,
+    var attachStderr: kotlin.Boolean? = null,
     // An object mapping ports to an empty object in the form:  `{\"<port>/<tcp|udp|sctp>\": {}}`
     @Json(name = "ExposedPorts")
     var exposedPorts: kotlin.collections.MutableMap<kotlin.String, kotlin.Any>? = null,
     // Attach standard streams to a TTY, including `stdin` if it is not closed.
     @Json(name = "Tty")
-    var tty: kotlin.Boolean? = false,
+    var tty: kotlin.Boolean? = null,
     // Open `stdin`
     @Json(name = "OpenStdin")
-    var openStdin: kotlin.Boolean? = false,
+    var openStdin: kotlin.Boolean? = null,
     // Close `stdin` after one attached client disconnects
     @Json(name = "StdinOnce")
-    var stdinOnce: kotlin.Boolean? = false,
+    var stdinOnce: kotlin.Boolean? = null,
     // A list of environment variables to set inside the container in the form `[\"VAR=value\", ...]`. A variable without `=` is removed from the environment, rather than to have an empty value.
     @Json(name = "Env")
     var env: kotlin.collections.MutableList<kotlin.String>? = null,
@@ -123,7 +123,7 @@ data class ContainerCreateRequest(
     var labels: kotlin.collections.MutableMap<kotlin.String, kotlin.String>? = null,
     // Signal to stop a container as a string or unsigned integer.
     @Json(name = "StopSignal")
-    var stopSignal: kotlin.String? = "SIGTERM",
+    var stopSignal: kotlin.String? = null,
     // Timeout to stop a container in seconds. If omitted, the daemon-wide default (`default-stop-timeout`) is used.
     @Json(name = "StopTimeout")
     var stopTimeout: kotlin.Int? = null,

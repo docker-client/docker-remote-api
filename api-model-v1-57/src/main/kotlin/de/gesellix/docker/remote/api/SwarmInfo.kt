@@ -46,16 +46,16 @@ import de.gesellix.docker.remote.api.PeerNode
 data class SwarmInfo(
     // Unique identifier of for this node in the swarm.
     @Json(name = "NodeID")
-    var nodeID: kotlin.String? = "",
+    var nodeID: kotlin.String? = null,
     // IP address at which this node can be reached by other nodes in the swarm.
     @Json(name = "NodeAddr")
-    var nodeAddr: kotlin.String? = "",
+    var nodeAddr: kotlin.String? = null,
     @Json(name = "LocalNodeState")
-    var localNodeState: LocalNodeState? = LocalNodeState.EMPTY,
+    var localNodeState: LocalNodeState? = null,
     @Json(name = "ControlAvailable")
-    var controlAvailable: kotlin.Boolean? = false,
+    var controlAvailable: kotlin.Boolean? = null,
     @Json(name = "Error")
-    var error: kotlin.String? = "",
+    var error: kotlin.String? = null,
     // List of ID's and addresses of other managers in the swarm.
     @Json(name = "RemoteManagers")
     var remoteManagers: kotlin.collections.MutableList<PeerNode>? = null,

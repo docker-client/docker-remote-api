@@ -44,10 +44,10 @@ data class TaskSpecRestartPolicy(
     var delay: kotlin.Long? = null,
     // Maximum attempts to restart a given container before giving up (default value is 0, which is ignored).
     @Json(name = "MaxAttempts")
-    var maxAttempts: kotlin.Long? = 0L,
+    var maxAttempts: kotlin.Long? = null,
     // Windows is the time window used to evaluate the restart policy (default value is 0, which is unbounded).
     @Json(name = "Window")
-    var window: kotlin.Long? = 0L,
+    var window: kotlin.Long? = null,
 ) {
     /**
      * Condition for restart.

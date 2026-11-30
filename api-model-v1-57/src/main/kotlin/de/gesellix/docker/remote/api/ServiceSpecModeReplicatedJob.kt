@@ -36,7 +36,7 @@ import com.squareup.moshi.JsonClass
 data class ServiceSpecModeReplicatedJob(
     // The maximum number of replicas to run simultaneously.
     @Json(name = "MaxConcurrent")
-    var maxConcurrent: kotlin.Long? = 1L,
+    var maxConcurrent: kotlin.Long? = null,
     // The total number of replicas desired to reach the Completed state. If unset, will default to the value of `MaxConcurrent`
     @Json(name = "TotalCompletions")
     var totalCompletions: kotlin.Long? = null,

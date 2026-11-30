@@ -52,7 +52,7 @@ data class ServiceSpecUpdateConfig(
     var monitor: kotlin.Long? = null,
     // The fraction of tasks that may fail during an update before the failure action is invoked, specified as a floating point number between 0 and 1.
     @Json(name = "MaxFailureRatio")
-    var maxFailureRatio: java.math.BigDecimal? = java.math.BigDecimal("0"),
+    var maxFailureRatio: java.math.BigDecimal? = null,
     // The order of operations when rolling out an updated task. Either the old task is shut down before the new task is started, or the new task is started before the old task is shut down.
     @Json(name = "Order")
     var order: ServiceSpecUpdateConfig.Order? = null,

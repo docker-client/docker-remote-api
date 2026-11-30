@@ -80,18 +80,18 @@ data class NetworkInspect(
     var IPAM: IPAM? = null,
     // Whether the network is created to only allow internal networking connectivity.
     @Json(name = "Internal")
-    var `internal`: kotlin.Boolean? = false,
+    var `internal`: kotlin.Boolean? = null,
     // Whether a global / swarm scope network is manually attachable by regular containers from workers in swarm mode.
     @Json(name = "Attachable")
-    var attachable: kotlin.Boolean? = false,
+    var attachable: kotlin.Boolean? = null,
     // Whether the network is providing the routing-mesh for the swarm cluster.
     @Json(name = "Ingress")
-    var ingress: kotlin.Boolean? = false,
+    var ingress: kotlin.Boolean? = null,
     @Json(name = "ConfigFrom")
     var configFrom: ConfigReference? = null,
     // Whether the network is a config-only network. Config-only networks are placeholder networks for network configurations to be used by other networks. Config-only networks cannot be used directly to run containers or services.
     @Json(name = "ConfigOnly")
-    var configOnly: kotlin.Boolean? = false,
+    var configOnly: kotlin.Boolean? = null,
     // Network-specific options uses when creating the network.
     @Json(name = "Options")
     var options: kotlin.collections.MutableMap<kotlin.String, kotlin.String>? = null,
