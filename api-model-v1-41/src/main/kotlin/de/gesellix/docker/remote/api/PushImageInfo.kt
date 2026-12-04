@@ -28,8 +28,6 @@ import com.squareup.moshi.JsonClass
 import de.gesellix.docker.remote.api.ProgressDetail
 
 /**
- *
- *
  * @param error
  * @param status
  * @param progress

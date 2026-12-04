@@ -27,8 +27,6 @@ import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 
 /**
- *
- *
  * @param name Name for the node.
  * @param labels User-defined key/value metadata.
  * @param role Role of the node.

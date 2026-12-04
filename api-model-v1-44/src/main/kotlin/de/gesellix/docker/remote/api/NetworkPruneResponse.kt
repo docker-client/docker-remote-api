@@ -27,8 +27,6 @@ import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 
 /**
- *
- *
  * @param networksDeleted Networks that were deleted
  */
 @JsonClass(generateAdapter = true)

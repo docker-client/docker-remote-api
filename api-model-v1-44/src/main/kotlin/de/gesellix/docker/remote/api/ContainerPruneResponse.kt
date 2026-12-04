@@ -27,8 +27,6 @@ import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 
 /**
- *
- *
  * @param containersDeleted Container IDs that were deleted
  * @param spaceReclaimed Disk space reclaimed in bytes
  */

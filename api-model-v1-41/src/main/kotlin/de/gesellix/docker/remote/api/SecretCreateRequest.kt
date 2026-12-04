@@ -28,8 +28,6 @@ import com.squareup.moshi.JsonClass
 import de.gesellix.docker.remote.api.Driver
 
 /**
- *
- *
  * @param name User-defined name of the secret.
  * @param labels User-defined key/value metadata.
  * @param `data` Base64-url-safe-encoded ([RFC 4648](https://tools.ietf.org/html/rfc4648#section-5)) data to store as secret.  This field is only used to _create_ a secret, and is not returned by other endpoints.

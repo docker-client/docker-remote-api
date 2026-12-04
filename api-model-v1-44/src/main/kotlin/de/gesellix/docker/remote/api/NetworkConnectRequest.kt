@@ -28,8 +28,6 @@ import com.squareup.moshi.JsonClass
 import de.gesellix.docker.remote.api.EndpointSettings
 
 /**
- *
- *
  * @param container The ID or name of the container to connect to the network.
  * @param endpointConfig
  */

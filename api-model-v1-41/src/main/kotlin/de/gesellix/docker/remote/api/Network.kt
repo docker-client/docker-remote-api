@@ -29,8 +29,6 @@ import de.gesellix.docker.remote.api.IPAM
 import de.gesellix.docker.remote.api.NetworkContainer
 
 /**
- *
- *
  * @param name
  * @param id
  * @param created

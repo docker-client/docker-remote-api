@@ -48,7 +48,7 @@ data class RegistryServiceConfig(
     @Json(name = "InsecureRegistryCIDRs")
     var insecureRegistryCIDRs: kotlin.collections.MutableList<kotlin.String>? = null,
     @Json(name = "IndexConfigs")
-    var indexConfigs: kotlin.collections.MutableMap<kotlin.String, IndexInfo>? = null,
+    var indexConfigs: kotlin.collections.MutableMap<kotlin.String, IndexInfo?>? = null,
     // List of registry URLs that act as a mirror for the official (`docker.io`) registry.
     @Json(name = "Mirrors")
     var mirrors: kotlin.collections.MutableList<kotlin.String>? = null,

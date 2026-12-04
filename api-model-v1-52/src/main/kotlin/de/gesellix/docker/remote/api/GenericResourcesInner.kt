@@ -29,8 +29,6 @@ import de.gesellix.docker.remote.api.GenericResourcesInnerDiscreteResourceSpec
 import de.gesellix.docker.remote.api.GenericResourcesInnerNamedResourceSpec
 
 /**
- *
- *
  * @param namedResourceSpec
  * @param discreteResourceSpec
  */

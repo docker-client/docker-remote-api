@@ -30,8 +30,6 @@ import de.gesellix.docker.remote.api.EndpointSpec
 import de.gesellix.docker.remote.api.ServiceEndpointVirtualIPsInner
 
 /**
- *
- *
  * @param spec
  * @param ports
  * @param virtualIPs

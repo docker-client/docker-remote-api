@@ -32,8 +32,6 @@ import de.gesellix.docker.remote.api.NetworkStatus
 import de.gesellix.docker.remote.api.PeerInfo
 
 /**
- *
- *
  * @param name Name of the network.
  * @param id ID that uniquely identifies a network on a single machine.
  * @param created Date and time at which the network was created in [RFC 3339](https://www.ietf.org/rfc/rfc3339.txt) format with nano-seconds.

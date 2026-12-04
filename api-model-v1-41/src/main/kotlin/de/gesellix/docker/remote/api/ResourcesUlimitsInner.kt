@@ -27,8 +27,6 @@ import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 
 /**
- *
- *
  * @param name Name of ulimit
  * @param soft Soft limit
  * @param hard Hard limit

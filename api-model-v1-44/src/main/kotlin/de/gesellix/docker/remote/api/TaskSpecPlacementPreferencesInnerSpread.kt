@@ -27,8 +27,6 @@ import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 
 /**
- *
- *
  * @param spreadDescriptor label descriptor, such as `engine.labels.az`.
  */
 @JsonClass(generateAdapter = true)

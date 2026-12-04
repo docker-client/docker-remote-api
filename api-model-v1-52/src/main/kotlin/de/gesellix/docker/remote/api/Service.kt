@@ -33,8 +33,6 @@ import de.gesellix.docker.remote.api.ServiceSpec
 import de.gesellix.docker.remote.api.ServiceUpdateStatus
 
 /**
- *
- *
  * @param ID
  * @param version
  * @param createdAt

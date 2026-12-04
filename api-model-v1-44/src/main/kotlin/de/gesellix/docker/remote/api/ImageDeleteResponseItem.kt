@@ -27,8 +27,6 @@ import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 
 /**
- *
- *
  * @param untagged The image ID of an image that was untagged
  * @param deleted The image ID of an image that was deleted
  */

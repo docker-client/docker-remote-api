@@ -27,8 +27,6 @@ import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 
 /**
- *
- *
  * @param container The ID or name of the container to disconnect from the network.
  * @param force Force the container to disconnect from the network.
  */

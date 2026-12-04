@@ -33,8 +33,6 @@ import de.gesellix.docker.remote.api.RestartPolicy
 import de.gesellix.docker.remote.api.ThrottleDevice
 
 /**
- *
- *
  * @param cpuShares An integer value representing this container's relative CPU weight versus other containers.
  * @param memory Memory limit in bytes.
  * @param cgroupParent Path to `cgroups` under which the container's `cgroup` is created. If the path is not absolute, the path is considered to be relative to the `cgroups` path of the init process. Cgroups are created if they do not already exist.

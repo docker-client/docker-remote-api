@@ -29,8 +29,6 @@ import de.gesellix.docker.remote.api.ClusterVolume
 import de.gesellix.docker.remote.api.VolumeUsageData
 
 /**
- *
- *
  * @param name Name of the volume.
  * @param driver Name of the volume driver used by the volume.
  * @param mountpoint Mount path of the volume on the host.

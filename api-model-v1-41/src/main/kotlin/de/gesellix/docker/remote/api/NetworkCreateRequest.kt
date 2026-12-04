@@ -28,8 +28,6 @@ import com.squareup.moshi.JsonClass
 import de.gesellix.docker.remote.api.IPAM
 
 /**
- *
- *
  * @param name The network's name.
  * @param checkDuplicate Deprecated: CheckDuplicate is now always enabled.
  * @param driver Name of the network driver plugin to use.

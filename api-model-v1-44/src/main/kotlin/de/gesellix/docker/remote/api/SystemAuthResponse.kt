@@ -27,8 +27,6 @@ import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 
 /**
- *
- *
  * @param status The status of the authentication
  * @param identityToken An opaque token used to authenticate a user after a successful login
  */
