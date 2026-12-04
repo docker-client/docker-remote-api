@@ -1,5 +1,4 @@
 rootProject.name = "docker-remote-api"
-include("api-model-v1-41")
 include("api-model-v1-44")
 include("api-model-v1-52")
 include("api-model-v1-57")
