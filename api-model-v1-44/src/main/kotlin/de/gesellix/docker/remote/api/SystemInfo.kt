@@ -34,8 +34,6 @@ import de.gesellix.docker.remote.api.SwarmInfo
 import de.gesellix.docker.remote.api.SystemInfoDefaultAddressPoolsInner
 
 /**
- *
- *
  * @param ID Unique identifier of the daemon.  <p><br /></p>  > **Note**: The format of the ID itself is not part of the API, and > should not be considered stable.
  * @param containers Total number of containers on the host.
  * @param containersRunning Number of containers with status `\"running\"`.

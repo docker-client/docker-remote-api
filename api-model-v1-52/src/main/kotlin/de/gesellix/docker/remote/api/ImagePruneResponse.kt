@@ -28,8 +28,6 @@ import com.squareup.moshi.JsonClass
 import de.gesellix.docker.remote.api.ImageDeleteResponseItem
 
 /**
- *
- *
  * @param imagesDeleted Images that were deleted
  * @param spaceReclaimed Disk space reclaimed in bytes
  */

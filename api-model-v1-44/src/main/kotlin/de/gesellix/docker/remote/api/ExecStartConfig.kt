@@ -27,8 +27,6 @@ import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 
 /**
- *
- *
  * @param detach Detach from the command.
  * @param tty Allocate a pseudo-TTY.
  * @param consoleSize Initial console size, as an `[height, width]` array.

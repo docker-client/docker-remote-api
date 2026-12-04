@@ -28,8 +28,6 @@ import com.squareup.moshi.JsonClass
 import de.gesellix.docker.remote.api.IPAMConfig
 
 /**
- *
- *
  * @param driver Name of the IPAM driver to use.
  * @param config List of IPAM configuration options, specified as a map:  ``` {\"Subnet\": <CIDR>, \"IPRange\": <CIDR>, \"Gateway\": <IP address>, \"AuxAddress\": <device_name:IP address>} ``` 
  * @param options Driver-specific options, specified as a map.

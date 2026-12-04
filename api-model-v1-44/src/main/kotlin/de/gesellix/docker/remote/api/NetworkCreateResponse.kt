@@ -27,8 +27,6 @@ import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 
 /**
- *
- *
  * @param id The ID of the created network.
  * @param warning
  */

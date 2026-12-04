@@ -32,8 +32,6 @@ import de.gesellix.docker.remote.api.TaskState
 import de.gesellix.docker.remote.api.TaskStatus
 
 /**
- *
- *
  * @param ID The ID of the task.
  * @param version
  * @param createdAt

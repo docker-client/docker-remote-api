@@ -29,8 +29,6 @@ import de.gesellix.docker.remote.api.ErrorDetail
 import de.gesellix.docker.remote.api.ProgressDetail
 
 /**
- *
- *
  * @param id
  * @param error
  * @param errorDetail

@@ -27,8 +27,6 @@ import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 
 /**
- *
- *
  * @param attachStdin Attach to `stdin` of the exec command.
  * @param attachStdout Attach to `stdout` of the exec command.
  * @param attachStderr Attach to `stderr` of the exec command.

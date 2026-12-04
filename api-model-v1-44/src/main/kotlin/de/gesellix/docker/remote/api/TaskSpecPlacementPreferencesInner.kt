@@ -28,8 +28,6 @@ import com.squareup.moshi.JsonClass
 import de.gesellix.docker.remote.api.TaskSpecPlacementPreferencesInnerSpread
 
 /**
- *
- *
  * @param spread
  */
 @JsonClass(generateAdapter = true)

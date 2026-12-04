@@ -35,8 +35,6 @@ import de.gesellix.docker.remote.api.OCIDescriptor
 import de.gesellix.docker.remote.api.Storage
 
 /**
- *
- *
  * @param id The ID of this container as a 128-bit (64-character) hexadecimal string (32 bytes).
  * @param created Date and time at which the container was created, formatted in [RFC 3339](https://www.ietf.org/rfc/rfc3339.txt) format with nano-seconds.
  * @param path The path to the command being run

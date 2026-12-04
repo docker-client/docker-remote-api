@@ -31,8 +31,6 @@ import de.gesellix.docker.remote.api.SwarmSpec
 import de.gesellix.docker.remote.api.TLSInfo
 
 /**
- *
- *
  * @param ID The ID of the swarm.
  * @param version
  * @param createdAt Date and time at which the swarm was initialised in [RFC 3339](https://www.ietf.org/rfc/rfc3339.txt) format with nano-seconds.

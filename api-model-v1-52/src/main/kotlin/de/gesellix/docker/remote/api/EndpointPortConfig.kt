@@ -27,8 +27,6 @@ import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 
 /**
- *
- *
  * @param name
  * @param protocol
  * @param targetPort The port inside the container.
@@ -52,8 +50,6 @@ data class EndpointPortConfig(
     var publishMode: EndpointPortConfig.PublishMode? = PublishMode.Ingress,
 ) {
     /**
-     *
-     *
      * Values: Tcp,Udp,Sctp
      */
     @JsonClass(generateAdapter = false)

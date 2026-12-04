@@ -30,8 +30,6 @@ import de.gesellix.docker.remote.api.ImageID
 import de.gesellix.docker.remote.api.ProgressDetail
 
 /**
- *
- *
  * @param id
  * @param stream
  * @param errorDetail

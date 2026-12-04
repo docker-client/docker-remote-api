@@ -29,8 +29,6 @@ import de.gesellix.docker.remote.api.ConfigReference
 import de.gesellix.docker.remote.api.IPAM
 
 /**
- *
- *
  * @param name The network's name.
  * @param driver Name of the network driver plugin to use.
  * @param scope The level at which the network exists (e.g. `swarm` for cluster-wide or `local` for machine level).

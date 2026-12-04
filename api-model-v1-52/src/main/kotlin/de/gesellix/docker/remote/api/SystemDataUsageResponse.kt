@@ -31,8 +31,6 @@ import de.gesellix.docker.remote.api.ImagesDiskUsage
 import de.gesellix.docker.remote.api.VolumesDiskUsage
 
 /**
- *
- *
  * @param imagesDiskUsage
  * @param containersDiskUsage
  * @param volumesDiskUsage

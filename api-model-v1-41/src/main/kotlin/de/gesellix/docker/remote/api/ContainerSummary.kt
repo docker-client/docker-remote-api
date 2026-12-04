@@ -31,8 +31,6 @@ import de.gesellix.docker.remote.api.MountPoint
 import de.gesellix.docker.remote.api.Port
 
 /**
- *
- *
  * @param id The ID of this container
  * @param names The names that this container has been given
  * @param image The name of the image used when creating this container

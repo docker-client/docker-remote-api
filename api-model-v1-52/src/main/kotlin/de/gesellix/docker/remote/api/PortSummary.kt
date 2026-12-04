@@ -49,8 +49,6 @@ data class PortSummary(
     var publicPort: kotlin.Int? = null,
 ) {
     /**
-     *
-     *
      * Values: Tcp,Udp,Sctp
      */
     @JsonClass(generateAdapter = false)

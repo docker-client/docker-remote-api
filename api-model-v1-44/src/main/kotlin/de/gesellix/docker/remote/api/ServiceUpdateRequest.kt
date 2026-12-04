@@ -33,8 +33,6 @@ import de.gesellix.docker.remote.api.ServiceSpecUpdateConfig
 import de.gesellix.docker.remote.api.TaskSpec
 
 /**
- *
- *
  * @param name Name of the service.
  * @param labels User-defined key/value metadata.
  * @param taskTemplate

@@ -33,8 +33,6 @@ import de.gesellix.docker.remote.api.MountPoint
 import de.gesellix.docker.remote.api.NetworkSettings
 
 /**
- *
- *
  * @param id The ID of the container
  * @param created The time the container was created
  * @param path The path to the command being run

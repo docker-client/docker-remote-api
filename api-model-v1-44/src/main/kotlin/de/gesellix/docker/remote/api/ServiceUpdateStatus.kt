@@ -46,8 +46,6 @@ data class ServiceUpdateStatus(
     var message: kotlin.String? = null,
 ) {
     /**
-     *
-     *
      * Values: Updating,Paused,Completed
      */
     @JsonClass(generateAdapter = false)

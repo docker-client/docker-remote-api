@@ -27,8 +27,6 @@ import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 
 /**
- *
- *
  * @param base The network address in CIDR format
  * @param propertySize The network pool size
  */

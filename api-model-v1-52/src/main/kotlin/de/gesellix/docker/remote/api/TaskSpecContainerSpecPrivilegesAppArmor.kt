@@ -37,8 +37,6 @@ data class TaskSpecContainerSpecPrivilegesAppArmor(
     var mode: TaskSpecContainerSpecPrivilegesAppArmor.Mode? = null,
 ) {
     /**
-     *
-     *
      * Values: Default,Disabled
      */
     @JsonClass(generateAdapter = false)

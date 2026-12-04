@@ -31,8 +31,6 @@ import de.gesellix.docker.remote.api.ImageSummary
 import de.gesellix.docker.remote.api.Volume
 
 /**
- *
- *
  * @param layersSize
  * @param images
  * @param containers

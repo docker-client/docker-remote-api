@@ -30,8 +30,6 @@ import de.gesellix.docker.remote.api.HostConfig
 import de.gesellix.docker.remote.api.NetworkingConfig
 
 /**
- *
- *
  * @param hostname The hostname to use for the container, as a valid RFC 1123 hostname.
  * @param domainname The domain name to use for the container.
  * @param user Commands run as this user inside the container. If omitted, commands run as the user specified in the image the container was started from.  Can be either user-name or UID, and optional group-name or GID, separated by a colon (`<user-name|UID>[<:group-name|GID>]`).

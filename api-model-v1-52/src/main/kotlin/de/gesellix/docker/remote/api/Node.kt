@@ -32,8 +32,6 @@ import de.gesellix.docker.remote.api.NodeStatus
 import de.gesellix.docker.remote.api.ObjectVersion
 
 /**
- *
- *
  * @param ID
  * @param version
  * @param createdAt Date and time at which the node was added to the swarm in [RFC 3339](https://www.ietf.org/rfc/rfc3339.txt) format with nano-seconds.

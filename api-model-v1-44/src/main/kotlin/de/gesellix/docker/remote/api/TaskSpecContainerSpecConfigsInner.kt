@@ -28,8 +28,6 @@ import com.squareup.moshi.JsonClass
 import de.gesellix.docker.remote.api.TaskSpecContainerSpecConfigsInnerFile
 
 /**
- *
- *
  * @param file
  * @param runtime Runtime represents a target that is not mounted into the container but is used by the task  <p><br /><p>  > **Note**: `Configs.File` and `Configs.Runtime` are mutually > exclusive
  * @param configID ConfigID represents the ID of the specific config that we're referencing.

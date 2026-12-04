@@ -40,8 +40,6 @@ data class HostConfigAllOfLogConfig(
     var config: kotlin.collections.MutableMap<kotlin.String, kotlin.String>? = null,
 ) {
     /**
-     *
-     *
      * Values: JsonFile,Syslog,Journald,Gelf,Fluentd,Awslogs,Splunk,Etwlogs,None
      */
     @JsonClass(generateAdapter = false)

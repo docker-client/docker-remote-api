@@ -29,8 +29,6 @@ import de.gesellix.docker.remote.api.ConfigSpec
 import de.gesellix.docker.remote.api.ObjectVersion
 
 /**
- *
- *
  * @param ID
  * @param version
  * @param createdAt

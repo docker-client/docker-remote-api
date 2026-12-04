@@ -27,8 +27,6 @@ import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 
 /**
- *
- *
  * @param protocol Protocol for communication with the external CA (currently only `cfssl` is supported).
  * @param URL URL where certificate signing requests should be sent.
  * @param options An object with key/value pairs that are interpreted as protocol-specific options for the external CA driver.

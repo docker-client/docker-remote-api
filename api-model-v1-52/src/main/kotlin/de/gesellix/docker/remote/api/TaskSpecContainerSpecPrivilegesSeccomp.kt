@@ -41,8 +41,6 @@ data class TaskSpecContainerSpecPrivilegesSeccomp(
     var profile: kotlin.String? = null,
 ) {
     /**
-     *
-     *
      * Values: Default,Unconfined,Custom
      */
     @JsonClass(generateAdapter = false)
