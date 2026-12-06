@@ -46,7 +46,7 @@ data class ServiceUpdateStatus(
     var message: kotlin.String? = null,
 ) {
     /**
-     * Values: Updating,Paused,Completed
+     * Values: Updating,Paused,Completed,RollbackStarted,RollbackPaused,RollbackCompleted
      */
     @JsonClass(generateAdapter = false)
     enum class State(
@@ -60,5 +60,14 @@ data class ServiceUpdateStatus(
 
         @Json(name = "completed")
         Completed("completed"),
+
+        @Json(name = "rollback_started")
+        RollbackStarted("rollback_started"),
+
+        @Json(name = "rollback_paused")
+        RollbackPaused("rollback_paused"),
+
+        @Json(name = "rollback_completed")
+        RollbackCompleted("rollback_completed"),
     }
 }
