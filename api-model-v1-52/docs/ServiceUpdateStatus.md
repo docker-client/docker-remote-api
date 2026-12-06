@@ -14,7 +14,7 @@
 ## Enum: State
 | Name | Value |
 | ---- | ----- |
-| state | updating, paused, completed |
+| state | updating, paused, completed, rollback_started, rollback_paused, rollback_completed |
 
 
 
