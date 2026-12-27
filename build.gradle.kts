@@ -31,6 +31,11 @@ val dependencyGroupVersions = mapOf<String, String>(
 )
 
 subprojects {
+    // ktlintFormat rewrites the sources in place, so the compiler must not read them at the same time.
+    tasks.matching { it.name == "compileKotlin" }.configureEach {
+        mustRunAfter(tasks.matching { it.name == "ktlintMainSourceSetFormat" })
+    }
+
     configurations.all {
         if (!name.startsWith("ktlint")) {
             resolutionStrategy {
